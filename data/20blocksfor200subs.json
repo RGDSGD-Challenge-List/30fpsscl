@@ -1,11 +1,8 @@
 {
-    "id": 138053540,
-    "name": "20BLOCKSFOR200SUBS",
-    "author": "Xed01",
-    "creators": ["1"],
+    "idcreators": ["1"],
     "verifier": "Xed01",
     "verification": "https://medal.tv/games/screen-capture/clip/n4hUFvG2IRzoe1U6t?invite=cr-MSx1bWQsNDI2OTQ3NzUx",
-    "percentToQualify": "100",
+    "percentToQualify": "100"
     "enjoyment": "2.466s",
     "records": [
         {
@@ -16,25 +13,14 @@
         },
         {
             "user": "SodaVortex",
-            "link": "https://youtu.be/dlnaZU26m4Y",
+            "link": "https://youtu.be/dlnaZU26m4Y"
             "percent": 100,
             "hz": 0
         },
         {
             "user": "Sandwich",
-            "link": "https://youtu.be/vPwczntvHrQ",
-            "percent": 100,
-            "hz": 0
-        },
-                                        {
-            "user": "aelzfr",
-            "link":  "https://www.youtube.com/watch?v=ckR28VsIZZs",
-            "percent": 100,
-            "hz": 0
-                                               },
-                 {
-            "user": "pilka2",
-            "link": "https://youtu.be/HL99fkTFK7g?si=bY_v9HgAb80iuXUW",
+            "link": "https://youtu.be/vPwczntvHrQ"
+            "percu.be/HL99fkTFK7g?si=bY_v9HgAb80iuXUW",
             "percent": 100,
             "hz": 0
         },
